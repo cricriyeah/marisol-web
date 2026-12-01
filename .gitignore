@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.taste-skill/chrome-*
+shots
+tsconfig.tsbuildinfo
+.taste-skill/prof
+.great_cto
+# material crudo del cliente (PDF, PPTX, fotos de WhatsApp): no se sube al repo
+datosmarisol
+.taste-skill/gate
+shared

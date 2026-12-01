@@ -1,0 +1,186 @@
+consistency  C:\Users\kkjf\desarrollo\marisolpersianas\out\index.html
+--quick: not checked: scroll-linked (stepping), scroll-reveal (the reveal walk; IntersectionObserver reveals are read), hover-spill, hidden-visual, loop-pause, forms, reduced-motion, the dead-IntersectionObserver walk (hidden content is read with scripts off and under reduced motion), hover-move. Still told: IntersectionObserver reveals (scroll-reveal), held sections (pinned) and CSS scroll timelines (scroll-linked); faults inside held or [data-big-scene] sections are WARNs
+
+1440x900  11 screens  7 FAIL  11 WARN
+  FAIL card-layout     section#cortinas > div.wrap > div.grid.productos  "Cortinas Wave Bandas verticales de tela "
+       5 of 5 cards drawn one way (one panel, ground, placement and fragment): copies of one card  [1440-07-card-layout.jpg]
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL copy-headings   div.wrap > div.grid.productos > a.card.card--row:nth-of-type(3) > h3  "Panel japonés"
+       "Panel japonés" names no product, part, place or section (8 headings like it; at most one brand line per page) (and 7 more like it: "Qué modelo va en cada cu", "También instalamos toldo", "Preguntas antes de cotiz", "¿Cómo mido mi ventana?", ...)  [1440-06-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL photo-upscale   div.wrap > div.hero-text.grid > div.hero-visual.frame > img.frame__img  "img: Cortinas de tela delgada y cortinas"
+       hero-cortinas-640.webp: 640x524 shown at 628x716, blown up 1.37x  [1440-01-photo-upscale.jpg]
+       fix: use a source at least as wide as the picture is shown (twice that for sharp screens)
+  FAIL photo-upscale   div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1)  "img: Persiana enrollable gris bajada a m"
+       enrollables-640.webp: 640x351 shown at 628x531, blown up 1.51x  [1440-04-photo-upscale.jpg]
+       fix: use a source at least as wide as the picture is shown (twice that for sharp screens)
+  FAIL phone-number    header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "https://wa.me/526121030404?text=Hola%2C%"
+       a WhatsApp link calls a number in a real dialable format: "https://wa.me/526121030404?text=Hola%2C%"; a visitor can dial it and reach a stranger (and 3 more like it: div.hero-text.grid > div.hero-copy.span-6 > div.btn-row > a.btn.btn--primary, div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)  [1440-02-phone-number.jpg]
+       fix: drop the number and its tel: link (a "Request a call" form may stand in), unless the brief gives the number
+  WARN scroll-reveal   section#cuartos > div.wrap.grid > figure.develop.span-6
+       starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1440-08-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN scroll-reveal   section#nosotros > div.wrap > p.mo-wh__text  "Marisol Ibarra Gómez abrió Grupo Decorat"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(16) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [1440-05-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN no-visual       section#preguntas  "Preguntas antes de cotizar"
+       pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)  [1440-11-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN copy-headings   div.wrap > div.grid > article.card.card--row:nth-of-type(1) > h3  "Manda una foto de la ventana"
+       the card title "Manda una foto de la ventana" names no product, part, place or section (2 card titles like it) (and 1 more like it: "Dinos qué buscas")  [1440-10-copy-headings.jpg]
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  WARN copy-buttons    header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "Cotizar por WhatsApp"
+       "Cotizar por WhatsApp" does not start with a verb (book, buy, try, start, get, see...)  [1440-03-copy-buttons.jpg]
+       fix: label buttons with a verb and what the visitor gets ("Book a room", "Start free trial")
+  WARN section-gaps    section#cuartos / section#cotizar
+       285px between these sections, +57% against the median 181px  [1440-09-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#cotizar / section#servicios
+       194px between these sections, -42% against the median 337px of gaps at a change of ground  [1440-14-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#preguntas / footer#contact
+       uneven space at the edge of a band: 230px outside its edge, 117px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [1440-13-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN photo-set       div.wrap.grid > div.span-5 > div.frame.frame--photo > img.frame__img  "sala-panel-640.webp"
+       12 photographs in more than one look: lightness from 0.43 to 0.84; saturation from 0.07 to 0.47; the odd one out is sala-panel-640.webp  [1440-12-photo-set.jpg]
+       fix: grade the photographs to one look (light, colour, warmth), or replace the odd one out
+  WARN photo-credit    (the page text)
+       1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people
+       fix: confirm the library photograph shows the client's own product, place or people; otherwise replace it
+  WARN action-repeat   header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary  "cotizar por whatsapp"
+       "cotizar por whatsapp" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it  [1440-15-action-repeat.jpg]
+       fix: show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once
+  FAIL section-height  section#cortinas  "Cortinas y persianas de lamasCortinas de"
+       the section's content does not fit it: its lowest content ends 843px below its top, past 828px (the section less 72px of bottom padding) (SR-2)  [1440-rhythm-01-section-height.jpg]
+       fix: fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups
+  FAIL row-lines       section#cortinas > div.wrap > div.grid.productos  "Cortinas WaveBandas verticales de tela q"
+       a row of 2 items: its last item ends at 925px, the container's right line at 1360px (2px either way) (SR-7)  [1440-rhythm-02-row-lines.jpg]
+       fix: start the row's first item on the container's left line and end its last on the right line, every item one height
+
+390x844  19 screens  4 FAIL  17 WARN
+  FAIL tap-size        ul.rows.span-6 > li:nth-of-type(4) > span.rows__name > a  "Persianas romanas"
+       a 148x19px tap target: 0px from the next one ("Cotizar por WhatsApp"), so a thumb lands on the wrong one  [390-02-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  FAIL card-layout     section#cortinas > div.wrap > div.grid.productos  "Cortinas Wave Bandas verticales de tela "
+       5 of 5 cards drawn one way (one panel, ground, placement and fragment): copies of one card  [390-07-card-layout.jpg]
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL section-gaps    section#cuartos / section#cotizar
+       487px between these sections, +132% against the median 210px  [390-10-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL photo-upscale   div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1)  "img: Persiana enrollable gris bajada a m"
+       enrollables-640.webp: 390x213 shown at 342x774, blown up 3.63x  [390-05-photo-upscale.jpg]
+       fix: use a source at least as wide as the picture is shown (twice that for sharp screens)
+  WARN nav             header.nav > div.wrap.nav__bar > button.nav__toggle
+       the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge  [390-01-nav.jpg]
+       fix: start the nav's first item and end its last on the content's two edges
+  WARN tap-size        ul.rows.span-6 > li:nth-of-type(1) > span.rows__name > a  "Persianas enrollables"
+       a 167x19px tap target (and 2 more like it on this screen): under the 44px a phone needs  [390-03-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  WARN scroll-reveal   section#nosotros > div.wrap > p.mo-wh__text  "Marisol Ibarra Gómez abrió Grupo Decorat"
+       starts "color" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [390-06-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN scroll-reveal   section#cuartos > div.wrap.grid > figure.develop.span-6
+       starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)  [390-08-scroll-reveal.jpg]
+       fix: show it at rest: no fade, rise or unmask when it is scrolled into view
+  WARN no-visual       section#servicios  "También instalamos toldos, pisos y aire "
+       pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)  [390-15-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN no-visual       section#preguntas  "Preguntas antes de cotizar"
+       pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)  [390-18-no-visual.jpg]
+       fix: give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits
+  WARN cta             section#cuartos  "Qué modelo va en cada cuarto"
+       a section over 1.5 screens long with no link or button in it  [390-09-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#cotizar  "Cómo pedir tu cotización en 3 pasos"
+       a section over 1.5 screens long with no link or button in it  [390-12-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#servicios  "También instalamos toldos, pisos y aire "
+       a section over 1.5 screens long with no link or button in it  [390-16-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN cta             section#preguntas  "Preguntas antes de cotizar"
+       a section over 1.5 screens long with no link or button in it  [390-19-cta.jpg]
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  WARN off-grid        div.closing__links > div.footer__legal > span > a  "Aviso de privacidad"
+       left edge at 199px, 2px off a common edge of its section at 201px (3 elements, like a)  [390-20-off-grid.jpg]
+       fix: move it onto the page margin, or the column edge its section uses
+  WARN section-gaps    main#top > section.hero.hero--split / section#productos
+       119px between these sections, -43% against the median 210px  [390-04-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#cotizar / section#servicios
+       370px between these sections, -34% against the median 564px of gaps at a change of ground  [390-13-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#preguntas / footer#contact
+       709px between these sections, +26% against the median 564px of gaps at a change of ground  [390-21-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN section-gaps    section#cotizar / section#servicios
+       uneven space at the edge of a band: 275px outside its edge, 95px inside it (the space on either side of a change of ground reads as one gap only when the two match)  [390-14-section-gaps.jpg]
+       fix: use one gap between sections (all within 25% of each other)
+  WARN photo-set       div.wrap.grid > div.span-5 > div.frame.frame--photo > img.frame__img  "sala-panel-640.webp"
+       13 photographs in more than one look: lightness from 0.41 to 0.84; saturation from 0.08 to 0.45; the odd one out is sala-panel-640.webp  [390-17-photo-set.jpg]
+       fix: grade the photographs to one look (light, colour, warmth), or replace the odd one out
+  WARN fade-cut        div.wrap > div.grid > article.card.card--row:nth-of-type(1) > p  "Agrega las medidas aproximadas: primero "
+       a line of article.card.card--row:nth-of-type(1) fades out under its edge ("Agrega las medidas apr"): drawn at a fraction of #473d3e on #ebe0d9, half-erased  [390-11-fade-cut.jpg]
+       fix: fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased
+
+first screen at 1280, 1152, 1024, 896, 768  0 FAIL  0 WARN
+
+the page at 320x640, walked for what runs past the screen's edge  1 FAIL
+  WARN tap-size        [320] ul.rows.span-6 > li:nth-of-type(1) > span.rows__name > a  "Persianas enrollables"
+       a 167x19px tap target: under the 44px a phone needs  [narrow-320-01-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+  FAIL tap-size        [320] ul.rows.span-6 > li:nth-of-type(2) > span.rows__name > a  "Sheer Elegance traslúcida"
+       a 204x19px tap target: 0px from the next one ("Cotizar por WhatsApp"), so a thumb lands on the wrong one  [narrow-320-02-tap-size.jpg]
+       fix: make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box
+
+checks
+  PASS assets                 PASS shader-lint            PASS gl-fallback            
+  PASS empty-visual           PASS hero-fill              PASS flush                  
+  PASS placeholder            PASS sample-label           PASS caption                
+  PASS credit-wall            WARN nav                    PASS nav-covers             
+  PASS spill                  PASS off-viewport           PASS fold-card              
+  SKIP hover-spill            PASS overlap-text           PASS collide                
+  FAIL tap-size               PASS row-gap                PASS cut-text               
+  PASS fold-cut               PASS marquee                SKIP scroll-linked          
+  WARN scroll-reveal          PASS pinned                 SKIP loop-pause             
+  SKIP reduced-motion         PASS hidden-content         PASS webgl                  
+  WARN no-visual              PASS text-only              PASS card-visual            
+  SKIP hidden-visual          PASS card-family            FAIL card-layout            
+  PASS nesting                PASS effect-repeat          PASS ui-fit                 
+  PASS ui-centre              PASS dark-ground            PASS button-styles          
+  PASS button-shape           PASS same-action            PASS button-picture         
+  WARN cta                    PASS pricing-tiers          PASS copy-headline          
+  PASS copy-fact              FAIL copy-headings          WARN copy-buttons           
+  PASS copy-actions           PASS heading-scale          PASS stagger                
+  PASS top-stagger            WARN off-grid               PASS col-edge               
+  PASS right-edge             PASS centre-axis            PASS tilt                   
+  PASS contrast               PASS text-contrast          PASS body-size              
+  PASS busy-ground            FAIL section-gaps           PASS proximity              
+  PASS hole                   PASS links                  SKIP forms                  
+  FAIL photo-upscale          WARN photo-set              WARN photo-credit           
+  PASS nav-family             PASS nav-labels             PASS link-styles            
+  PASS heading-align          PASS label-centre           PASS fake-button            
+  PASS stranded-action        PASS orphan                 PASS unit-break             
+  PASS tab-wrap               PASS effects-fit            WARN fade-cut               
+  PASS photo-weight           PASS copy-length            PASS nav-current            
+  PASS progress-bar           PASS photo-repeat           PASS button-contrast        
+  PASS photo-print            PASS grounds                PASS split-align            
+  PASS fact-agree             PASS fold-action            PASS action-count           
+  PASS one-screen             SKIP hover                  SKIP hover-move             
+  PASS product-shown          PASS same-object            PASS font-load              
+  PASS visual-caption         PASS visual-empty           PASS effect-kind            
+  PASS hero-enter             PASS moment-none            PASS street-number          
+  PASS postcode               PASS coordinates            PASS company-number         
+  FAIL phone-number           PASS hero-screen            FAIL section-height         
+  PASS section-air            PASS one-section            PASS one-heading            
+  PASS container-edges        FAIL row-lines              PASS split-pair             
+  PASS motion-layer           PASS count-text             PASS loop-cycle             
+  PASS section-tile           PASS empty-area             PASS a11y-name              
+  PASS img-alt                PASS field-label            PASS heading-order          
+  PASS tabindex               PASS focus-ring             PASS focus-visible          
+  PASS focus-hidden           PASS skip-link              PASS menu-toggle            
+  PASS lang                   PASS page-meta              PASS share-meta             
+  WARN action-repeat          PASS map-link               PASS open-now               
+  PASS assumed                PASS run-on                 PASS form-fields            
+  PASS form-send              
+
+total  12 FAIL  29 WARN  (crops and report.json in C:\Users\kkjf\desarrollo\marisolpersianas\out\.taste-skill\consistency)

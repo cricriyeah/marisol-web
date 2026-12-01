@@ -1,0 +1,543 @@
+{
+ "start": "2026-11-28T02:24:36.540Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 0,
+ "status": "done",
+ "history": [
+  {
+   "at": "2026-11-28T02:33:42.963Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "block",
+   "reason": "a build is active in C:\\Users\\kkjf\\desarrollo\\marisolpersianas, but no page was found in C:\\Users\\kkjf\\desarrollo\\marisolpersianas, so nothing was checked. If y",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-28T02:33:48.850Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no page was found in C:\\Users\\kkjf\\desarrollo\\marisolpersianas; told once, stop allowed",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-11-28T02:39:42.412Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no page was found in C:\\Users\\kkjf\\desarrollo\\marisolpersianas; told once, stop allowed",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-28T03:03:17.504Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 17,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "17 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-28T03:08:41.059Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 11,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "11 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-28T03:12:37.178Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 3,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "3 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-28T03:12:40.596Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 3,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-11-28T03:15:39.500Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 3,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "3 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-11-28T03:32:38.654Z",
+   "mode": "done",
+   "status": "done",
+   "reason": "el dueño pidió parar; reportará los errores uno por uno en otra sesión",
+   "round": 0
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "out/index.html",
+  "dir": "C:\\Users\\kkjf\\desarrollo\\marisolpersianas",
+  "kind": "service",
+  "start": "2026-11-28T02:24:36.540Z",
+  "by": "start.mjs",
+  "url": null,
+  "root": "out",
+  "category": "persianas y cortinas a medida",
+  "primary": "Pedir cotización por WhatsApp"
+ },
+ "setupTold": true,
+ "session": "ed7af7c8-3025-4e11-92ad-355653e941af",
+ "at": "2026-11-28T03:32:38.655Z",
+ "roundKey": "d6f3e9be948cc084:bd19a612",
+ "roundFree": true,
+ "idleFree": false,
+ "blockKey": "d6f3e9be948cc084:bd19a612",
+ "fp": "d6f3e9be948cc084",
+ "page": "out/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "copy-headings",
+    "where": "h2#cuartos-h \"Qué modelo va en cada cuarto\"",
+    "msg": "\"Qué modelo va en cada cuarto\" names no product, part, place or section (7 headings like it; at most one brand line per page) (and 6 more like it: \"También instalamos toldo\", \"Preguntas antes de cotiz\", \"¿Cómo mido mi ventana?\", \"¿Qué diferencia hay entr\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#cuartos-h \"Qué modelo va en cada cuarto\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Persiana enrollable gris bajada a m\"",
+    "msg": "enrollables.webp: 720x395 shown at 628x531, blown up 1.34x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Persiana enrollable gris bajada a m\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Cortina vertical Wave blanca en un \"",
+    "msg": "cortinas-wave.webp: 720x395 shown at 628x531, blown up 1.34x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Cortina vertical Wave blanca en un \""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/526121030404?text=Hola%2C%\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/526121030404?text=Hola%2C%\"; a visitor can dial it and reach a stranger (and 3 more like it: div.hero-text.grid > div.hero-copy.span-6 > div.btn-row > a.btn.btn--primary, div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/526121030404?text=Hola%2C%\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "section#cuartos > div.wrap.grid > figure.develop.span-6 > img \"img: Persianas enrollables screen bajada\"",
+    "msg": "sala-screen-640.webp: 390x288 shown at 342x456, blown up 1.58x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "section#cuartos > div.wrap.grid > figure.develop.span-6 > img \"img: Persianas enrollables screen bajada\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#cuartos > div.wrap.grid > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#nosotros > div.wrap > p.mo-wh__text \"Marisol Ibarra Gómez abrió Grupo Decorat\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(16) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.wrap > div.grid > article.card.card--row:nth-of-type(1) > h3 \"Manda una foto de la ventana\"",
+    "msg": "the card title \"Manda una foto de la ventana\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Dinos qué buscas\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Cotizar por WhatsApp\"",
+    "msg": "\"Cotizar por WhatsApp\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Pedir cotización por WhatsApp\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#cuartos / section#cotizar",
+    "msg": "257px between these sections, +36% against the median 189px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#cotizar / section#servicios",
+    "msg": "194px between these sections, -25% against the median 259px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#servicios / section#preguntas",
+    "msg": "337px between these sections, +30% against the median 259px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "section#preguntas > div.wrap.grid > div.frame.frame--photo > img.frame__img \"sala-panel.webp\"",
+    "msg": "7 photographs in more than one look: saturation from 0.07 to 0.43; the odd one out is sala-panel.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"cotizar por whatsapp\"",
+    "msg": "\"cotizar por whatsapp\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#productos \"Persianas de tela que instalamos\"",
+    "msg": "pictures, effects and mocks cover 16% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#cortinas \"Cortinas y persianas de lamas\"",
+    "msg": "pictures, effects and mocks cover 15% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#servicios \"También instalamos toldos, pisos y aire \"",
+    "msg": "pictures, effects and mocks cover 21% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#preguntas \"Preguntas antes de cotizar\"",
+    "msg": "pictures, effects and mocks cover 23% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#cuartos \"Qué modelo va en cada cuarto\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#cotizar \"Cómo pedir tu cotización en 3 pasos\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#servicios \"También instalamos toldos, pisos y aire \"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#preguntas \"Preguntas antes de cotizar\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "div.closing__links > div.footer__legal > span > a \"Aviso de privacidad\"",
+    "msg": "left edge at 199px, 2px off a common edge of its section at 201px (3 elements, like a)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--split / section#productos",
+    "msg": "119px between these sections, -59% against the median 288px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#cortinas / section#cuartos",
+    "msg": "406px between these sections, +41% against the median 288px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "section#preguntas > div.wrap.grid > div.frame.frame--photo > img.frame__img \"sala-panel-640.webp\"",
+    "msg": "9 photographs in more than one look: lightness from 0.42 to 0.85; saturation from 0.08 to 0.45; the odd one out is sala-panel-640.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 143,
+   "layout": 8
+  }
+ },
+ "open": [
+  {
+   "check": "photo-upscale",
+   "where": "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Persiana enrollable gris bajada a m\"",
+   "msg": "enrollables.webp: 720x395 shown at 628x531, blown up 1.34x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Persiana enrollable gris bajada a m\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Cortina vertical Wave blanca en un \"",
+   "msg": "cortinas-wave.webp: 720x395 shown at 628x531, blown up 1.34x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) \"img: Cortina vertical Wave blanca en un \""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "section#cuartos > div.wrap.grid > figure.develop.span-6 > img \"img: Persianas enrollables screen bajada\"",
+   "msg": "sala-screen-640.webp: 390x288 shown at 342x456, blown up 1.58x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "section#cuartos > div.wrap.grid > figure.develop.span-6 > img \"img: Persianas enrollables screen bajada\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "copy-headings",
+   "where": "h2#cuartos-h \"Qué modelo va en cada cuarto\"",
+   "msg": "\"Qué modelo va en cada cuarto\" names no product, part, place or section (7 headings like it; at most one brand line per page) (and 6 more like it: \"También instalamos toldo\", \"Preguntas antes de cotiz\", \"¿Cómo mido mi ventana?\", \"¿Qué diferencia hay entr\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#cuartos-h \"Qué modelo va en cada cuarto\""
+   ],
+   "reason": "The page is in Spanish; each heading names a thing (modelo, cuarto, cotización, preguntas, persianas) but the noun list the check reads is English."
+  },
+  {
+   "check": "phone-number",
+   "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/526121030404?text=Hola%2C%\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/526121030404?text=Hola%2C%\"; a visitor can dial it and reach a stranger (and 3 more like it: div.hero-text.grid > div.hero-copy.span-6 > div.btn-row > a.btn.btn--primary, div.wrap > div.closing__cta.close--photo > div.section-head--split > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/526121030404?text=Hola%2C%\""
+   ],
+   "reason": "The main action is the client's own WhatsApp; the number comes from the client's business card and CV and sits only inside the wa.me link, never printed."
+  }
+ ],
+ "warnCount": 24,
+ "doneReason": "el dueño pidió parar; reportará los errores uno por uno en otra sesión"
+}

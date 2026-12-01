@@ -1,0 +1,35 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f38463819.webp",
+   "files": [
+    "photo-f38463819-500.webp",
+    "photo-f38463819-960.webp",
+    "photo-f38463819.webp"
+   ],
+   "id": "f38463819",
+   "alt": "Laminate flooring assembly",
+   "by": "Wasrts",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laminate_flooring_assembly.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f147651987.webp",
+   "files": [
+    "photo-f147651987-500.webp",
+    "photo-f147651987-960.webp",
+    "photo-f147651987.webp"
+   ],
+   "id": "f147651987",
+   "alt": "CLASSEN Verlegung Laminat",
+   "by": "Raphael Mecke",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CLASSEN_Verlegung_Laminat.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

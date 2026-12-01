@@ -1,0 +1,17 @@
+[
+  {
+    "check": "phone-number",
+    "target": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary",
+    "reason": "The main action is the client's own WhatsApp; the number comes from the client's business card and CV and sits only inside the wa.me link, never printed."
+  },
+  {
+    "check": "copy-headings",
+    "target": "Qué modelo va en cada cuarto",
+    "reason": "The page is in Spanish; each heading names a thing (modelo, cuarto, cotización, preguntas, persianas) but the noun list the check reads is English."
+  },
+  {
+    "check": "card-layout",
+    "target": "section#cuartos > div.wrap > ul.cuartos",
+    "reason": "Six rooms compared side by side: the owner approved this exact grid in the 2026-11-30 preview (https://claude.ai/artifact/SjTvRwSwdGLkJcEYo9FbTt). Each card differs by photo, need, light level and models; giving rooms different card shapes would make the comparison harder to read."
+  }
+]

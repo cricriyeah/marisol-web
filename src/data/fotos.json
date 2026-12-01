@@ -1,0 +1,66 @@
+{
+  "cortinas-de-tela": {
+    "w": 1570,
+    "w640": 640
+  },
+  "enrollables": {
+    "w": 944,
+    "w640": 640
+  },
+  "escritorio-enrollable": {
+    "w": 832,
+    "w640": 640
+  },
+  "estudio-enrollable": {
+    "w": 1024,
+    "w640": 640
+  },
+  "panel-japones": {
+    "w": 1695,
+    "w640": 640
+  },
+  "oficina-enrollable": {
+    "w": 1510,
+    "w640": 640
+  },
+  "persianas-de-madera": {
+    "w": 944,
+    "w640": 640
+  },
+  "sala-madera": {
+    "w": 1024,
+    "w640": 640
+  },
+  "sala-panel": {
+    "w": 713,
+    "w640": 640
+  },
+  "sala-screen": {
+    "w": 1180,
+    "w640": 640
+  },
+  "persianas-de-aluminio": {
+    "w": 1693,
+    "w640": 640
+  },
+  "sheer-elegance-traslucida": {
+    "w": 1694,
+    "w640": 640
+  },
+  "sheer-elegance-blackout": {
+    "w": 944,
+    "w640": 640
+  },
+  "romanas": {
+    "w": 1695,
+    "w640": 640
+  },
+  "cortinas-wave": {
+    "w": 1694,
+    "w640": 640
+  },
+  "hero-cortinas": {
+    "w": 1386,
+    "w640": 640
+  }
+}

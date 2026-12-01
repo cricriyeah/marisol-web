@@ -1,0 +1,16 @@
+gate: checking out/index.html (service); this takes a few minutes on a CPU Chrome
+gate: 3 FAIL open
+  FAIL photo-upscale    div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) "im  [1440, 390]
+       enrollables.webp: 720x395 shown at 628x531, blown up 1.34x
+       fix: use a source at least as wide as the picture is shown (twice that for sharp screens)
+  FAIL photo-upscale    div.wrap > div.grid.grid--top > div.frame.frame--photo > img.frame__img:nth-of-type(1) "im  [1440, 390]
+       cortinas-wave.webp: 720x395 shown at 628x531, blown up 1.34x
+       fix: use a source at least as wide as the picture is shown (twice that for sharp screens)
+  FAIL section-gaps     section#cuartos / section#cotizar  [390]
+       487px between these sections, +135% against the median 207px
+       fix: use one gap between sections (all within 25% of each other)
+  WAIVED copy-headings h2#cuartos-h "Qué modelo va en cada cuarto": The page is in Spanish; each heading names a thing (modelo, cuarto, cotización, preguntas, persianas) but the noun list the check reads is English.
+  WAIVED phone-number header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary "https://: The main action is the client's own WhatsApp; the number comes from the client's business card and CV and sits only inside the wa.me link, never printed.
+  21 WARN (not blocking), first: scroll-reveal section#cuartos > div.wrap.grid > figure; scroll-reveal section#nosotros > div.wrap > p.mo-wh__t; copy-headings div.wrap > div.grid > article.card.card-; copy-buttons header.nav > div.wrap.nav__bar > div.nav; copy-actions (the page)
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 3 (round 1 of 3)
